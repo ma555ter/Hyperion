@@ -1,4 +1,4 @@
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25090391.svg)](https://doi.org/10.5281/zenodo.25090391) [![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25090390.svg)](https://doi.org/10.5281/zenodo.25090390)
+[![DOI](https://zenodo.org10.5281/zenodo.25090391.svg)](https://doi.org10.5281/zenodo.25090391) [![Concept DOI](https://zenodo.org10.5281/zenodo.25090390.svg)](https://doi.org10.5281/zenodo.25090390)
 
 # Hyperion — M₅₀₄ Streaming CLI & SDK Gateway
 
