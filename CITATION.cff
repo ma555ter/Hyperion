@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use Hyperion in your research or software, please cite it as below."
+title: "Hyperion: M504 Streaming CLI & SDK Gateway"
+version: 0.1.0
+date-released: 2026-12-11
+authors:
+  - family-names: Loginov
+    given-names: Sergey
+    orcid: "https://orcid.org"
+license: MIT
+repository-code: "https://github.com{repo}"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25090391
+  - type: doi
+    value: 10.5281/zenodo.25090390
