@@ -8,7 +8,7 @@ authors:
     given-names: Sergey
     orcid: "https://orcid.org"
 license: MIT
-repository-code: "https://github.com"
+repository-code: "https://github.com/ma555ter/Hyperion"
 identifiers:
   - type: doi
     value: 10.5281/zenodo.25090391
